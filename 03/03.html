@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>03: Built-in Calculator</title>
+
+    <link rel="stylesheet" href="03style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>03: Built-in Calculator</h1>
+
+    <div class="container">
+        <div id="calculator">
+                 <!-- Read only does not allow the user to type into the input.-->
+            <input id="display" readonly> 
+            <div id="keys">
+                <button onclick="appendToDisplay('+')" class="operators-btn">+</button>
+                <button onclick="appendToDisplay('7')">7</button>
+                <button onclick="appendToDisplay('8')">8</button>
+                <button onclick="appendToDisplay('9')">9</button>
+                <button onclick="appendToDisplay('-')" class="operators-btn">-</button>
+                <button onclick="appendToDisplay('4')">4</button>
+                <button onclick="appendToDisplay('5')">5</button>
+                <button onclick="appendToDisplay('6')">6</button>
+                <button onclick="appendToDisplay('*')" class="operators-btn">*</button>
+                <button onclick="appendToDisplay('1')">1</button>
+                <button onclick="appendToDisplay('2')">2</button>
+                <button onclick="appendToDisplay('3')">3</button>
+                <button onclick="appendToDisplay('/')" class="operators-btn">/</button>
+                <button onclick="appendToDisplay('0')">0</button>
+                <button onclick="appendToDisplay('.')">.</button>
+                <button onclick="calculate()">=</button>
+                <button onclick="clearDisplay()" class="operators-btn">C</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="resources">
+        <p><span id="subtitle">Resources Used and Referenced</span><br>
+            <a href="https://www.youtube.com/watch?v=I5kj-YsmWjM" target="_blank">[VIDEO] Build this JS Calculator in 15 minutes!</a><br>
+            <br><br><br>
+        </p>
+    </div>
+
+    <div id="raw">
+        <a href="../zips/03.zip" download>Source Code</a>
+    </div>
+
+    <a id="return" href="../index.html"><span><</span> Return</a>
+
+    <div id="canvas"></div>
+    <script src="03.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01: Clicker Game Mockup</title>
+
+    <link rel="stylesheet" href="01style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>01: Clicker Game Mockup</h1>
+
+    <div id="resources">
+        <p><span id="subtitle">Resources Used and Referenced</span><br>
+            <a href="https://www.youtube.com/watch?v=W6NZfCO5SIk" target="_blank">[VIDEO] JavaScript Course for Beginners – Your First Step to Web Development</a><br>
+            <a href="https://www.youtube.com/watch?v=1C-seWzn9vo" target="_blank">[VIDEO] How to make a Simple Cookie Clicker Game with HTML and JavaScript</a><br>
+            <a href="https://www.w3schools.com/css/css3_buttons.asp" target="_blank">[WEBSITE] CSS Styling Buttons</a><br>
+            <a href="https://www.w3schools.com/howto/howto_html_download_link.asp" target="_blank">[WEBSITE] How TO - Download Link</a>
+            <br><br><br>
+        </p>
+    </div>
+
+    <div id="raw">
+        <a href="../zips/01.zip" download>Source Code</a>
+    </div>
+
+    <a id="return" href="../index.html"><span><</span> Return</a>
+
+    <div class="container">
+        <button type="button" id="cookieButton">
+            <img id="image" src="../images/cookie1.png"></button>
+    </div>
+    <div id="cookieDisplay">You have 0 cookies.</div>
+
+    <!-- Buttons -->
+    <div class="container">
+        <button type="button" class="buttons" id="upgradeClicker">Clicker Upgrade: 25 cookies</button>
+    </div>
+
+    <div class="container">
+        <button type="button" class="buttons" id="autoClicker">Auto Clicker: 15 cookies</button>
+    </div>
+
+    <div id="canvas"></div>
+        
+        <script>
+            let image = document.getElementById('image')
+
+            image.addEventListener('click', function(event){
+            image.classList.remove('interact');
+                void image.offsetWidth;
+            image.classList.add('interact');
+            });
+        </script>
+        
+        <script src="01.js"></script>
+
+</body>
+</html>

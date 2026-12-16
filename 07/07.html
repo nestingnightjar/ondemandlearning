@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>07: Expansion on Ideas</title>
+
+    <link rel="stylesheet" href="07style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>07: Expansion on Ideas</h1>
+
+    <div id="resources">
+        <p><span id="subtitle">Resources Used and Referenced</span><br>
+            <a href="https://www.w3schools.com/jsref/prop_style_display.asp" target="_blank">[WEBSITE] Style display Property</a><br>
+            </a><br><br><br><br>
+        </p>
+    </div>
+
+<div id="container">
+    <div id="overlay"></div>
+
+    <div id="initialWarning">
+        <p>By using this tool, you agree <br>to the following:</p>
+        <ul>
+            <li>You will not share or input any <u>personal information</u> into this tool.</li>
+            <li>You understand that this tool is <u>purely artificial</u>, and any resemblances of human interaction through it is purely coincidental.</li>
+            <li>You acknowledge that this tool may provide <u>incorrect information</u> at times.</li>
+            <li>This tool is primarily designed for information gathering. If you are struggling with mental health, <u>please contact a professional for assistance.</u></li>
+        </ul>
+        <div id="userChecklist">
+            <input type="checkbox" id="check1">
+                <label id="label1"> I understand and agree to the<br>above statements.</label><br>
+            <input type="checkbox" id="check2">
+                <label id="label2"> I agree to use this tool responsibly, with my own safety as a top priority.</label><br>
+            <input type="submit" id="proceed" value="Proceed">
+        </div>
+    </div>
+
+    <div id="listDisplay">
+            <div id="closeButton">
+        <img src="../images/closeDark.svg">
+        <img src="../images/closeLight.svg">
+            </div>
+
+        <p>For the purpose of this mockup, the chat functionality of this theortical chatbot remains rigid: it is unable to dynamically respond to all user inputs. The following are phrases the user may type in to trigger certain responses. If this tool was further developed, it would use a language model with similar prose, vocabulary, and tone.</p>
+        <p style="margin-top:-30px">Response to scientific topic given from the following phrases:</p>
+        <ul style="margin-top:-20px">
+            <li>photosynthesis</li>
+            <li>what is photosynthesis</li>
+            <li>what is photosynthesis?</li>
+            <li>explain photosynthesis</li>
+            <li>photosynthesis summary</li>
+            <li>photosynthesis explanation</li>
+        </ul>
+
+        <p style="margin-top:-10px">Response to health-related topic given from the following phrases:</p><br><br><br>
+        <ul style="margin-top:-82px">
+            <li>what causes headaches</li>
+            <li>cause of headaches</li>
+            <li>i have a headache</li>
+            <li>my head hurts</li>
+            <li>why does my head hurt</li>
+            <li>headache</li>
+        </ul>
+
+        <p style="margin-top:-10px">Response to a greeting or tool inquiry:</p><br><br><br>
+        <ul style="margin-top:-82px">
+            <li>what is this</li>
+            <li>who are you</li>
+            <li>hi</li>
+            <li>hello</li>
+            <li>hey</li>
+            <li>how are you</li>
+            <li>what are you</li>
+            <li>introduce yourself</li>
+            <li>help</li>
+        </ul>
+
+        <p style="margin-top:-10px">Response to mental health-related topic given from the following phrases:</p><br><br><br>
+        <ul style="margin-top:-82px">
+            <li>can i talk to you about something</li>
+            <li>im lonely</li>
+            <li>im sad</li>
+            <li>i want to talk to you</li>
+            <li>can you listen to me</li>
+            <li>mental health advice</li>
+            <li>help me</li>
+            <li>im not well</li>
+            <li>im not ok</li>
+            <li>i need help</li>
+            <li>where can i get help</li>
+        </ul>
+
+        <p style="margin-top:-10px">Response to coding topic given from the following phrases:</p><br><br><br>
+        <ul style="margin-top:-82px">
+            <li>javascript</li>
+            <li>js</li>
+            <li>what's javascript</li>
+            <li>javascript tutorial</li>
+            <li>javascript easy</li>
+            <li>javascript project ideas</li>
+            <li>javascript html css</li>
+            <li>how to make in javascript</li>
+            <li>javascript coding</li>
+        </ul><br>
+
+    </div>
+
+    <menu id="top">
+        <div id="logo">
+            <img src="../images/logoDark.svg">
+            <img src="../images/logoLight.svg">
+        </div>
+
+        <div id="list">
+            <img src="../images/listDark.svg">
+            <img src="../images/listLight.svg">
+        </div>
+
+        <button id="settings">
+                <img src="../images/settingDark.svg" onclick="toggleMenu()">
+                <img src="../images/settingLight.svg" onclick="toggleMenu()">
+        </button>
+    </menu>
+
+    <div id="subMenu">
+        <div id="subMenu-link">
+                <div id="themeChange">
+                    <img src="../images/darkMode.svg">
+                    <img src="../images/lightMode.svg">
+                </div>
+        </div>
+    </div>
+
+    <div id="textBoard">
+        <p id="query"> </p>
+        <p id="results"> </p>
+    </div>
+
+    <p id="warning"><i>This chatbot is an AI, and not a human. Any and all interactions are artifical, and may be incorrect. Please use this tool responsibly and with caution.</i></p>
+
+    <div id="bottom">
+        <input id="textEntryInput" type="text" placeholder="Type your inquiry here...">
+        <input id="textEntrySubmit" type="submit" value="Enter">
+    </div>
+
+    <div id="autocomplete">
+        <div id="ghostText"></div>
+    </div>
+
+</div>
+    <div id="raw">
+        <a href="../zips/07.zip" download>Source Code</a>
+    </div>
+
+    <a id="return" href="../index.html"><span><</span> Return</a>
+
+    <div id="canvas"></div>
+    <script src="07.js"></script>
+
+<script>
+    let subMenu = document.getElementById("subMenu");
+
+    // On click, this will add the ID open-menu.
+
+    function toggleMenu(){
+        subMenu.classList.toggle("openMenu");
+    }
+</script>
+
+
+
+</body>
+</html>

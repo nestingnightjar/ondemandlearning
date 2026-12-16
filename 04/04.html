@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>04: Interface Design Framework</title>
+
+    <link rel="stylesheet" href="04style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>04: Interface Design Framework</h1>
+
+    <div id="resources">
+        <p><span id="subtitle">Resources Used and Referenced</span><br>
+            <a href="https://www.w3schools.com/tags/tag_input.asp" target="_blank">[WEBSITE] HTML Input Tag</a><br>
+            <a href="https://www.youtube.com/watch?v=_gKEUYarehE" target="_blank">[VIDEO] Create a Dark Mode Switch with HTML, CSS, JavaScript<br>
+            <a href="https://www.w3schools.com/jsref/event_onkeydown.asp" target="_blank">[WEBSITE] onkeydown Event<br>
+            <a href="https://www.w3schools.com/jsref/met_document_getelementbyid.asp" target="_blank">[WEBSITE] HTML DOM Document getElementById()
+
+</a><br>
+            <br><br><br>
+        </p>
+    </div>
+
+<div id="container">
+    <menu id="top">
+        <button id="settings">
+                <img src="../images/settingDark.svg" onclick="toggleMenu()">
+                <img src="../images/settingLight.svg" onclick="toggleMenu()">
+        </button>
+    </menu>
+
+    <div id="subMenu">
+        <div id="subMenu-link">
+                <div id="themeChange">
+                    <img src="../images/darkMode.svg">
+                    <img src="../images/lightMode.svg">
+                </div>
+        </div>
+    </div>
+
+    <div id="textBoard">
+        <p id="query"> </p>
+        <p id="results"> </p>
+    </div>
+
+    <p id="warning"><i>This chatbot is an AI, and not a human. Any and all interactions are artifical, and may be incorrect. Please use this tool responsibly and with caution.</i></p>
+
+    <div id="bottom">
+        <input id="textEntryInput" type="text" placeholder="Type your inquiry here...">
+        <input id="textEntrySubmit" type="submit" value="Enter">
+    </div>
+</div>
+
+    <div id="raw">
+        <a href="../zips/04.zip" download>Source Code</a>
+    </div>
+
+    <a id="return" href="../index.html"><span><</span> Return</a>
+
+    <div id="canvas"></div>
+    <script src="04.js"></script>
+
+<script>
+    let subMenu = document.getElementById("subMenu");
+
+    // On click, this will add the ID open-menu.
+
+    function toggleMenu(){
+        subMenu.classList.toggle("openMenu");
+    }
+
+</script>
+
+
+
+</body>
+</html>

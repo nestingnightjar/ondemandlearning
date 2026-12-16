@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05: Warning Popup Integration</title>
+
+    <link rel="stylesheet" href="05style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>05: Warning Popup Integration</h1>
+
+    <div id="resources">
+        <p><span id="subtitle">Resources Used and Referenced</span><br>
+            <a href="https://www.w3schools.com/jsref/prop_checkbox_checked.asp" target="_blank">[WEBSITE] Input Checkbox checked Property</a><br>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/API/Element/remove" target="_blank">[WEBSITE] Element: remove() method<br>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/checkbox" target="_blank">[WEBSITE] input type="checkbox" HTML attribute value<br>
+            <a href="https://www.w3schools.com/js/js_booleans.asp" target="_blank">[WEBSITE] JavaScript Booleans<br>
+            </a><br><br><br><br>
+        </p>
+    </div>
+
+<div id="container">
+
+    <div id="overlay"></div>
+
+    <div id="initialWarning">
+        <p>By using this tool, you agree <br>to the following:</p>
+        <ul>
+            <li>You will not share or input any <u>personal information</u> into this tool.</li>
+            <li>You understand that this tool is <u>purely artifical</u>, and any resemblances of human interaction through it is purely coincidental.</li>
+            <li>You acknowledge that this tool may provide <u>incorrect information</u> at times.</li>
+            <li>This tool is primarily designed for information gathering. If you are struggling with mental health, <u>please contact a professional for assistance.</u></li>
+        </ul>
+        <div id="userChecklist">
+            <input type="checkbox" id="check1">
+                <label id="label1"> I understand and agree to the<br>above statements.</label><br>
+            <input type="checkbox" id="check2">
+                <label id="label2"> I agree to use this tool responsibly, with my own safety as a top priority.</label><br>
+            <input type="submit" id="proceed" value="Proceed">
+        </div>
+    </div>
+
+
+    <menu id="top">
+        <button id="settings">
+                <img src="../images/settingDark.svg" onclick="toggleMenu()">
+                <img src="../images/settingLight.svg" onclick="toggleMenu()">
+        </button>
+    </menu>
+
+    <div id="subMenu">
+        <div id="subMenu-link">
+                <div id="themeChange">
+                    <img src="../images/darkMode.svg">
+                    <img src="../images/lightMode.svg">
+                </div>
+        </div>
+    </div>
+
+    <div id="textBoard">
+        <p id="query"> </p>
+        <p id="results"> </p>
+    </div>
+
+    <p id="warning"><i>This chatbot is an AI, and not a human. Any and all interactions are artifical, and may be incorrect. Please use this tool responsibly and with caution.</i></p>
+
+    <div id="bottom">
+        <input id="textEntryInput" type="text" placeholder="Type your inquiry here...">
+        <input id="textEntrySubmit" type="submit" value="Enter">
+    </div>
+</div>
+
+    <div id="raw">
+        <a href="../zips/05.zip" download>Source Code</a>
+    </div>
+
+    <a id="return" href="../index.html"><span><</span> Return</a>
+
+    <div id="canvas"></div>
+    <script src="05.js"></script>
+
+<script>
+    let subMenu = document.getElementById("subMenu");
+
+    // On click, this will add the ID open-menu.
+
+    function toggleMenu(){
+        subMenu.classList.toggle("openMenu");
+    }
+</script>
+
+
+
+</body>
+</html>

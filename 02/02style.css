@@ -1,0 +1,270 @@
+html {
+    width: auto;
+    height: fit-content;  
+    font-family: 'Playfair Display', serif;
+    background-color: #D6E0FF;
+    color:#0D1330
+}
+
+/* Learning-Specific Code */
+
+nav {
+    position: absolute;
+        top: 40px; left: 0; bottom: 0; right: 0;
+    margin:auto;
+
+    background: #eaeeff;
+    width: 360px; 
+    height: 100px;
+
+    align-items: center;
+    justify-content: space-between;
+
+    z-index: 2;
+}
+
+ul {
+    display: flex;
+    color: black;
+    z-index: 2;
+
+    margin-top: -24px;
+    margin-left: 60px;
+}
+
+li {
+    color: black;
+    padding-left: 5px;
+    list-style-type:none;
+
+    z-index: 3;
+}
+
+nav ul {
+    width: 100%;
+    text-align: right; 
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: -10px 3px;
+}
+
+nav ul li a {
+    color: #000;
+    text-decoration: none;
+}
+
+.logo {
+    width: 75px; height: 75px;
+    margin-top: 12px;
+    margin-left: 12px;
+}
+
+.user-pic{
+    width: 45px;
+    height: 45px;
+    /* border-radius: 50%; */
+    cursor: pointer;
+    margin-left: 15px;
+    margin-top: -25px;
+}
+
+.sub-menu-wrap{
+    position: absolute;
+    top: 100%;
+    right:0%;
+    width: 190px;
+
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+
+.sub-menu-wrap.open-menu {
+    max-height: 400px;
+}
+
+.sub-menu {
+    background: #FFF;
+    padding-right: 10px; padding-left: 10px;
+    width: 174px;
+    margin: auto;
+
+    padding-bottom: 5px; padding-top: 15px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-info img {
+    width: 60px;
+    /* border-radius: 50%; */
+    margin-right: 15px;
+}
+
+.user-info h3{
+    font-weight: 300;
+}
+
+.sub-menu hr {
+    border: 0;
+    height: 1px;
+    width: 55%;
+    background: #ccc;
+    margin: -15px 70px 10px;
+}
+
+.sub-menu-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.sub-menu-link p{
+    width: 100%;
+    margin: -5px;
+}
+
+.sub-menu-link img {
+    width: 45px;
+    background: #e5e5ee;
+    /* border-radius: 50%; */
+    padding: 3px;
+    margin-right: 15px;
+    margin-bottom: 7px;
+}
+
+.buffer {
+    margin-top: 15px;
+}
+
+.sub-menu-link span{
+    font-size: 22px;
+    transition: transform 0.5s;
+    margin: 5px;
+}
+
+.sub-menu-link:hover span{
+    transform: translateX(5px)
+}
+
+.sub-menu-link:hover p {
+    font-weight: 600;
+}
+
+/* Essentials */
+.container {
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+    padding: 0.25em;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+a {
+    color: #273991;
+}
+
+a:visited {
+    color: #273991;
+}
+
+#canvas {
+	position: relative;
+	top:-10px; left:0; bottom:0; right:0;
+	margin: auto;
+
+	width: 360px;
+	height: 600px;
+	background: #0D1330;
+    border: rgb(230, 239, 255);
+    opacity: 1;
+
+    z-index: -10;
+    
+	overflow: hidden;
+}
+
+#subtitle{
+    font-size:18px;
+}
+
+#resources{
+    position: absolute;
+    top:665px; left:0; bottom:0; right:0;
+    margin: auto;
+
+    text-align:center;
+    z-index: 3;
+}
+
+#raw {
+    position: fixed;
+    top:1; left:20px; bottom:20px; right:0;
+    font-size: 14px;
+
+    z-index: 3;
+}
+
+#return {
+    position: fixed;
+    top:15px; left:20px;
+    font-size: 16x;
+    text-decoration: none;
+    margin: auto;
+}
+
+#return:hover {
+    font-weight: 600;
+    font-size: 16.5px;
+
+    transition: 0.5s;
+}
+
+#return:hover span {
+    display: inline-block;
+    transform: translateX(-3px);
+    transition: transform 0.5s;
+}
+
+@media (max-width: 768px) and (pointer: coarse) and (hover: none) {    
+    h1 {
+    font-size: 24px;
+    text-align: center;
+    }   
+
+    #canvas {
+        margin-top: -30px;
+    }
+
+    #return{
+        z-index: 3;
+        background-color: #D6E0FF;
+        padding: 4px;
+        border-radius: 10%;
+    }
+    
+    #raw {
+        background-color: #D6E0FF;
+        width: fit-content;
+        padding: 4px;
+        border-radius: 10%;
+    }
+    
+    #canvas {
+        position: absolute;
+        top: 100px;
+    }
+}

@@ -1,0 +1,206 @@
+html {
+    width: auto;
+    height: fit-content;  
+    font-family: 'Playfair Display', serif;
+    background-color: #D6E0FF;
+    color:#0D1330
+}
+
+/* Learning-Specific Code */
+button {
+    z-index: 10;
+}
+
+a {
+    color: #273991;
+}
+
+a:visited {
+    color: #273991;
+}
+
+img:hover {
+    scale: 105%;
+    transition: 0.1s;
+}
+
+.buttons:hover {
+    scale: 105%;
+    transition: 0.1s;
+}
+
+.container {
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+#cookieDisplay {
+    position: absolute;
+	    top: 450px; left:0; bottom:0; right:0;
+	    margin: auto;
+    color: #fff;
+    text-align: center;
+
+    z-index: 2;
+}
+
+#upgradeClicker {
+    position: absolute;
+	top: 450px; left:0; bottom:0; right:0;
+	margin: auto;
+
+    width: fit-content;
+    height: 35px;
+}
+
+#autoClicker {
+    position: absolute;
+	top: 500px; left:0; bottom:0; right:0;
+	margin: auto;
+
+    width: fit-content;
+    height: 35px;
+}
+
+.buttons {
+    background-color: #0D1330;
+    color: #D6E0FF;
+    border: 1px solid #D6E0FF;
+    font-size: 14px;
+    padding: 5.5px;
+
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#cookieButton {
+    position: absolute;
+	    top: 200px; left:-100px; bottom:0; right:0;
+    margin: auto;
+    
+    width: 100px; height: 100px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+#cookieButton img {
+    width: 200px; height: auto;
+}
+
+.interact {
+    animation: interact 0.1s ease-in-out;
+}
+
+@keyframes interact {
+    0% {
+    }
+    50% {
+    transform: scale(102%);
+    }
+    100% {
+    transform: scale(100%);
+    }
+}
+
+/* Essentials */
+h1 {
+    font-size: 24px;
+    text-align: center;
+    padding: 0.25em;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+a:visited {
+    color: #0D1330;
+}
+
+#canvas {
+	position: relative;
+	top:-10px; left:0; bottom:0; right:0;
+	margin: auto;
+
+	width: 360px;
+	height: 600px;
+	background: #0D1330;
+    border: rgb(230, 239, 255);
+    opacity: 1;
+    
+	overflow: hidden;
+}
+
+#subtitle{
+    font-size:18px;
+}
+
+#resources{
+    position: absolute;
+    top:665px; left:0; bottom:0; right:0;
+    margin: auto;
+
+    text-align:center;
+    z-index: 3;
+}
+
+#raw {
+    position: fixed;
+    top:1; left:20px; bottom:20px; right:0;
+    font-size: 14px;
+
+    z-index: 3;
+}
+
+#return {
+    position: fixed;
+    top:15px; left:20px;
+    font-size: 16x;
+    text-decoration: none;
+    margin: auto;
+}
+
+#return:hover {
+    font-weight: 600;
+    font-size: 16.5px;
+
+    transition: 0.5s;
+}
+
+#return:hover span {
+    display: inline-block;
+    transform: translateX(-3px);
+    transition: transform 0.5s;
+}
+
+@media (max-width: 768px) and (pointer: coarse) and (hover: none) {    
+    h1 {
+    font-size: 24px;
+    text-align: center;
+    }   
+
+    #canvas {
+        margin-top: -30px;
+    }
+
+    #return{
+        z-index: 3;
+        background-color: #D6E0FF;
+        padding: 4px;
+        border-radius: 10%;
+    }
+    
+    #raw {
+        background-color: #D6E0FF;
+        width: fit-content;
+        padding: 4px;
+        border-radius: 10%;
+    }
+    
+    #canvas {
+        position: absolute;
+        top: 100px;
+    }
+}
