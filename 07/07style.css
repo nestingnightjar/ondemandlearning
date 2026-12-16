@@ -318,7 +318,7 @@ input {
 }
 
 #closeButton {
-    position: absolute;
+    position: fixed;
         top: -500px; left: 275px; right: 0; bottom: 0;
     margin: auto;
 

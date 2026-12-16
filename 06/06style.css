@@ -57,18 +57,6 @@ html {
     display: block;
 }
 
-#preface {
-    position: absolute;
-    width: 400px;
-
-    font-size: 14px;
-    font-style: italic;
-    text-align: center;
-
-    margin: 590px 268px 0;
-    padding: 10px;
-}
-
 #overlay {
 	position: absolute;
 	top:288px; left:0; bottom:0; right:0;
